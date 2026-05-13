@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-13T17:21:51.284776" rpa="false" schemaversion="5">
+<suite id="s1" name="Elements" source="C:\Users\warik699\Desktop\Robot\study\Practice\ToolQA\Elements.robot">
+<test id="s1-t1" name="TC-001 Text Box" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-13T17:21:51.538730" level="INFO">Opening browser 'gc' to base url 'https://demoqa.com/text-box'.</msg>
+<arg>https://demoqa.com/text-box</arg>
+<arg>gc</arg>
+<arg>options=add_experimental_option("detach", True)</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-13T17:21:51.538365" elapsed="4.380453"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-13T17:21:55.920536" level="INFO">Typing text 'Kim Taehyung' into text field 'xpath=//div/input[@id="userName"]'.</msg>
+<arg>xpath=//div/input[@id="userName"]</arg>
+<arg>Kim Taehyung</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T17:21:55.919634" elapsed="0.176190"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-13T17:21:56.097102" level="INFO">Typing text 'kim.taehyung@example.com' into text field 'xpath=//div/input[@id="userEmail"]'.</msg>
+<arg>xpath=//div/input[@id="userEmail"]</arg>
+<arg>kim.taehyung@example.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T17:21:56.096689" elapsed="0.448486"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-13T17:21:56.546964" level="INFO">Typing text '123 Main Street, Seoul' into text field 'xpath=//div/textarea[@id="currentAddress"]'.</msg>
+<arg>xpath=//div/textarea[@id="currentAddress"]</arg>
+<arg>123 Main Street, Seoul</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T17:21:56.546628" elapsed="0.444679"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-13T17:21:56.992220" level="INFO">Typing text '456 Elm Street, Busan' into text field 'xpath=//div/textarea[@id="permanentAddress"]'.</msg>
+<arg>xpath=//div/textarea[@id="permanentAddress"]</arg>
+<arg>456 Elm Street, Busan</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T17:21:56.991800" elapsed="0.427916"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>xpath=//div[@id="output"]</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-05-13T17:21:57.420381" elapsed="0.357351"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-13T17:21:57.778621" level="INFO">Clicking element 'xpath=//div/button[@id="submit"]'.</msg>
+<msg time="2026-05-13T17:21:59.158085" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="None/selenium-screenshot-14.png"&gt;&lt;img src="None/selenium-screenshot-14.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-13T17:21:59.158380" level="FAIL">ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type="button" id="submit" class="btn btn-primary"&gt;...&lt;/button&gt; is not clickable at point (725, 605). Other element would receive the click: &lt;footer&gt;...&lt;/footer&gt;
+  (Session info: chrome=114.0.5735.199); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Backtrace:
+	GetHandleVerifier [0x00A1A813+48355]
+	(No symbol) [0x009AC4B1]
+	(No symbol) [0x008B5358]
+	(No symbol) [0x008E5062]
+	(No symbol) [0x008E3B98]
+	(No symbol) [0x008E239B]
+	(No symbol) [0x008E179E]
+	(No symbol) [0x008D9F5C]
+	(No symbol) [0x008FA73C]
+	(No symbol) [0x008D9A36]
+	(No symbol) [0x008FAA94]
+	(No symbol) [0x0090C922]
+	(No symbol) [0x008FA536]
+	(No symbol) [0x008D82DC]
+	(No symbol) [0x008D93DD]
+	GetHandleVerifier [0x00C7AABD+2539405]
+	GetHandleVerifier [0x00CBA78F+2800735]
+	GetHandleVerifier [0x00CB456C+2775612]
+	GetHandleVerifier [0x00AA51E0+616112]
+	(No symbol) [0x009B5F8C]
+	(No symbol) [0x009B2328]
+	(No symbol) [0x009B240B]
+	(No symbol) [0x009A4FF7]
+	BaseThreadInitThunk [0x753E5D49+25]
+	RtlInitializeExceptionChain [0x7719D83B+107]
+	RtlGetAppContainerNamedObjectPath [0x7719D7C1+561]
+</msg>
+<arg>xpath=//div/button[@id="submit"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-05-13T17:21:57.778285" elapsed="1.387490">ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type="button" id="submit" class="btn btn-primary"&gt;...&lt;/button&gt; is not clickable at point (725, 605). Other element would receive the click: &lt;footer&gt;...&lt;/footer&gt;
+  (Session info: chrome=114.0.5735.199); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Backtrace:
+	GetHandleVerifier [0x00A1A813+48355]
+	(No symbol) [0x009AC4B1]
+	(No symbol) [0x008B5358]
+	(No symbol) [0x008E5062]
+	(No symbol) [0x008E3B98]
+	(No symbol) [0x008E239B]
+	(No symbol) [0x008E179E]
+	(No symbol) [0x008D9F5C]
+	(No symbol) [0x008FA73C]
+	(No symbol) [0x008D9A36]
+	(No symbol) [0x008FAA94]
+	(No symbol) [0x0090C922]
+	(No symbol) [0x008FA536]
+	(No symbol) [0x008D82DC]
+	(No symbol) [0x008D93DD]
+	GetHandleVerifier [0x00C7AABD+2539405]
+	GetHandleVerifier [0x00CBA78F+2800735]
+	GetHandleVerifier [0x00CB456C+2775612]
+	GetHandleVerifier [0x00AA51E0+616112]
+	(No symbol) [0x009B5F8C]
+	(No symbol) [0x009B2328]
+	(No symbol) [0x009B240B]
+	(No symbol) [0x009A4FF7]
+	BaseThreadInitThunk [0x753E5D49+25]
+	RtlInitializeExceptionChain [0x7719D83B+107]
+	RtlGetAppContainerNamedObjectPath [0x7719D7C1+561]
+</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-05-13T17:21:59.166293" elapsed="0.000067"/>
+</kw>
+<status status="FAIL" start="2026-05-13T17:21:51.536903" elapsed="7.629861">ElementClickInterceptedException: Message: element click intercepted: Element &lt;button type="button" id="submit" class="btn btn-primary"&gt;...&lt;/button&gt; is not clickable at point (725, 605). Other element would receive the click: &lt;footer&gt;...&lt;/footer&gt;
+  (Session info: chrome=114.0.5735.199); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Backtrace:
+	GetHandleVerifier [0x00A1A813+48355]
+	(No symbol) [0x009AC4B1]
+	(No symbol) [0x008B5358]
+	(No symbol) [0x008E5062]
+	(No symbol) [0x008E3B98]
+	(No symbol) [0x008E239B]
+	(No symbol) [0x008E179E]
+	(No symbol) [0x008D9F5C]
+	(No symbol) [0x008FA73C]
+	(No symbol) [0x008D9A36]
+	(No symbol) [0x008FAA94]
+	(No symbol) [0x0090C922]
+	(No symbol) [0x008FA536]
+	(No symbol) [0x008D82DC]
+	(No symbol) [0x008D93DD]
+	GetHandleVerifier [0x00C7AABD+2539405]
+	GetHandleVerifier [0x00CBA78F+2800735]
+	GetHandleVerifier [0x00CB456C+2775612]
+	GetHandleVerifier [0x00AA51E0+616112]
+	(No symbol) [0x009B5F8C]
+	(No symbol) [0x009B2328]
+	(No symbol) [0x009B240B]
+	(No symbol) [0x009A4FF7]
+	BaseThreadInitThunk [0x753E5D49+25]
+	RtlInitializeExceptionChain [0x7719D83B+107]
+	RtlGetAppContainerNamedObjectPath [0x7719D7C1+561]
+</status>
+</test>
+<status status="FAIL" start="2026-05-13T17:21:51.287424" elapsed="7.880476"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Elements" id="s1" pass="0" fail="1" skip="0">Elements</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
