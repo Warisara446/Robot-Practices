@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-15T18:58:56.662463" rpa="false" schemaversion="5">
+<suite id="s1" name="RadioButton" source="C:\Users\warik699\Desktop\Robot\study\RobotPractice\ToolQA\Elements\RadioButton.robot">
+<test id="s1-t1" name="TC-001 cd Click on radio button Yes" line="12">
+<kw name="GO to Radio Button Page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-15T18:58:57.001998" level="INFO">Opening browser 'gc' to base url 'https://demoqa.com/radio-button'.</msg>
+<arg>${URL_RADIO}</arg>
+<arg>gc</arg>
+<arg>options=add_experimental_option("detach", True)</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-15T18:58:57.001595" elapsed="4.475971"/>
+</kw>
+<status status="PASS" start="2026-05-15T18:58:57.000382" elapsed="4.477551"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-15T18:59:01.479330" level="INFO">Clicking element 'xpath=//div/input[@id="yesRadio"]'.</msg>
+<arg>xpath=//div/input[@id="yesRadio"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-15T18:59:01.478672" elapsed="0.102514"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-15T18:59:06.582236" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-15T18:59:01.581506" elapsed="5.000873"/>
+</kw>
+<tag>Radio Button</tag>
+<status status="PASS" start="2026-05-15T18:58:56.999305" elapsed="9.583495"/>
+</test>
+<test id="s1-t2" name="TC-002 cd Click on radio button Impressive" line="18">
+<kw name="GO to Radio Button Page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-15T18:59:06.584574" level="INFO">Opening browser 'gc' to base url 'https://demoqa.com/radio-button'.</msg>
+<arg>${URL_RADIO}</arg>
+<arg>gc</arg>
+<arg>options=add_experimental_option("detach", True)</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-15T18:59:06.584349" elapsed="4.068795"/>
+</kw>
+<status status="PASS" start="2026-05-15T18:59:06.584026" elapsed="4.069429"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-15T18:59:10.654700" level="INFO">Clicking element 'xpath=//div/input[@id="impressiveRadio"]'.</msg>
+<arg>xpath=//div/input[@id="impressiveRadio"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-15T18:59:10.654067" elapsed="0.102278"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-15T18:59:15.759303" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-15T18:59:10.757905" elapsed="5.001569"/>
+</kw>
+<tag>Radio Button</tag>
+<status status="PASS" start="2026-05-15T18:59:06.583452" elapsed="9.176571"/>
+</test>
+<test id="s1-t3" name="TC-003 cd Click on radio button No" line="24">
+<kw name="GO to Radio Button Page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-15T18:59:15.762278" level="INFO">Opening browser 'gc' to base url 'https://demoqa.com/radio-button'.</msg>
+<arg>${URL_RADIO}</arg>
+<arg>gc</arg>
+<arg>options=add_experimental_option("detach", True)</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-15T18:59:15.761966" elapsed="4.329622"/>
+</kw>
+<status status="PASS" start="2026-05-15T18:59:15.761597" elapsed="4.330334"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-15T18:59:20.092906" level="INFO">Clicking element 'xpath=//div/input[@id="noRadio"]'.</msg>
+<msg time="2026-05-15T18:59:21.470641" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="../Result_Radio_Button/selenium-screenshot-3.png"&gt;&lt;img src="../Result_Radio_Button/selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-15T18:59:21.470849" level="FAIL">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input id="noRadio" disabled="" class="form-check-input disabled" type="radio" name="like"&gt; is not clickable at point (449, 198). Other element would receive the click: &lt;div class="col-12 mt-4 col-md-6 col-xl-7"&gt;...&lt;/div&gt;
+  (Session info: chrome=114.0.5735.199); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Backtrace:
+	GetHandleVerifier [0x00C0A813+48355]
+	(No symbol) [0x00B9C4B1]
+	(No symbol) [0x00AA5358]
+	(No symbol) [0x00AD5062]
+	(No symbol) [0x00AD3B98]
+	(No symbol) [0x00AD239B]
+	(No symbol) [0x00AD179E]
+	(No symbol) [0x00AC9F5C]
+	(No symbol) [0x00AEA73C]
+	(No symbol) [0x00AC9A36]
+	(No symbol) [0x00AEAA94]
+	(No symbol) [0x00AFC922]
+	(No symbol) [0x00AEA536]
+	(No symbol) [0x00AC82DC]
+	(No symbol) [0x00AC93DD]
+	GetHandleVerifier [0x00E6AABD+2539405]
+	GetHandleVerifier [0x00EAA78F+2800735]
+	GetHandleVerifier [0x00EA456C+2775612]
+	GetHandleVerifier [0x00C951E0+616112]
+	(No symbol) [0x00BA5F8C]
+	(No symbol) [0x00BA2328]
+	(No symbol) [0x00BA240B]
+	(No symbol) [0x00B94FF7]
+	BaseThreadInitThunk [0x75805D49+25]
+	RtlInitializeExceptionChain [0x7700D83B+107]
+	RtlGetAppContainerNamedObjectPath [0x7700D7C1+561]
+</msg>
+<arg>xpath=//div/input[@id="noRadio"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-05-15T18:59:20.092469" elapsed="1.384814">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input id="noRadio" disabled="" class="form-check-input disabled" type="radio" name="like"&gt; is not clickable at point (449, 198). Other element would receive the click: &lt;div class="col-12 mt-4 col-md-6 col-xl-7"&gt;...&lt;/div&gt;
+  (Session info: chrome=114.0.5735.199); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Backtrace:
+	GetHandleVerifier [0x00C0A813+48355]
+	(No symbol) [0x00B9C4B1]
+	(No symbol) [0x00AA5358]
+	(No symbol) [0x00AD5062]
+	(No symbol) [0x00AD3B98]
+	(No symbol) [0x00AD239B]
+	(No symbol) [0x00AD179E]
+	(No symbol) [0x00AC9F5C]
+	(No symbol) [0x00AEA73C]
+	(No symbol) [0x00AC9A36]
+	(No symbol) [0x00AEAA94]
+	(No symbol) [0x00AFC922]
+	(No symbol) [0x00AEA536]
+	(No symbol) [0x00AC82DC]
+	(No symbol) [0x00AC93DD]
+	GetHandleVerifier [0x00E6AABD+2539405]
+	GetHandleVerifier [0x00EAA78F+2800735]
+	GetHandleVerifier [0x00EA456C+2775612]
+	GetHandleVerifier [0x00C951E0+616112]
+	(No symbol) [0x00BA5F8C]
+	(No symbol) [0x00BA2328]
+	(No symbol) [0x00BA240B]
+	(No symbol) [0x00B94FF7]
+	BaseThreadInitThunk [0x75805D49+25]
+	RtlInitializeExceptionChain [0x7700D83B+107]
+	RtlGetAppContainerNamedObjectPath [0x7700D7C1+561]
+</status>
+</kw>
+<tag>Radio Button</tag>
+<status status="FAIL" start="2026-05-15T18:59:15.760933" elapsed="5.716995">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input id="noRadio" disabled="" class="form-check-input disabled" type="radio" name="like"&gt; is not clickable at point (449, 198). Other element would receive the click: &lt;div class="col-12 mt-4 col-md-6 col-xl-7"&gt;...&lt;/div&gt;
+  (Session info: chrome=114.0.5735.199); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Backtrace:
+	GetHandleVerifier [0x00C0A813+48355]
+	(No symbol) [0x00B9C4B1]
+	(No symbol) [0x00AA5358]
+	(No symbol) [0x00AD5062]
+	(No symbol) [0x00AD3B98]
+	(No symbol) [0x00AD239B]
+	(No symbol) [0x00AD179E]
+	(No symbol) [0x00AC9F5C]
+	(No symbol) [0x00AEA73C]
+	(No symbol) [0x00AC9A36]
+	(No symbol) [0x00AEAA94]
+	(No symbol) [0x00AFC922]
+	(No symbol) [0x00AEA536]
+	(No symbol) [0x00AC82DC]
+	(No symbol) [0x00AC93DD]
+	GetHandleVerifier [0x00E6AABD+2539405]
+	GetHandleVerifier [0x00EAA78F+2800735]
+	GetHandleVerifier [0x00EA456C+2775612]
+	GetHandleVerifier [0x00C951E0+616112]
+	(No symbol) [0x00BA5F8C]
+	(No symbol) [0x00BA2328]
+	(No symbol) [0x00BA240B]
+	(No symbol) [0x00B94FF7]
+	BaseThreadInitThunk [0x75805D49+25]
+	RtlInitializeExceptionChain [0x7700D83B+107]
+	RtlGetAppContainerNamedObjectPath [0x7700D7C1+561]
+</status>
+</test>
+<status status="FAIL" start="2026-05-15T18:58:56.664902" elapsed="24.814185"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="2" fail="1" skip="0">Radio Button</stat>
+</tag>
+<suite>
+<stat name="RadioButton" id="s1" pass="2" fail="1" skip="0">RadioButton</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
